@@ -1,0 +1,33 @@
+{
+  "calendarId": "<your-calendar-id>@group.calendar.google.com",
+  "calendarName": "Vinschool Calendar",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "tzOffset": "+07:00",
+  "daysAhead": 7,
+  "chromiumPath": "/Applications/Chromium.app/Contents/MacOS/Chromium",
+  "profileDir": "/Users/<username>/.local/share/vinschool-timetable-profile",
+  "lmsToolUrl": "https://lms.vinschool.edu.vn/accounts/1/external_tools/236?launch_type=global_navigation&toolId=timetable-236",
+  "timetableOrigin": "https://lms-lti-timetables.vinschool.edu.vn",
+  "mergeRules": {
+    "afternoonStartHour": 13,
+    "morningMaxGapMinutes": 10,
+    "afternoonMaxGapMinutes": 30
+  },
+  "colors": {
+    "cancelled": "8",
+    "subjects": {
+      "psychology": "4",
+      "ngữ văn": "3",
+      "business": "2",
+      "economics": "1"
+    },
+    "pastelFallbackOrder": [
+      "1",
+      "5",
+      "6",
+      "3",
+      "2",
+      "4"
+    ]
+  }
+}

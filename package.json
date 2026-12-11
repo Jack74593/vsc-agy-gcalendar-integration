@@ -1,0 +1,15 @@
+{
+  "name": "vinschool-timetable-sync",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "login": "node fetch_timetable.mjs --login",
+    "fetch": "node fetch_timetable.mjs",
+    "sync": "node sync_gcalendar.mjs",
+    "test": "node --test test/merge.test.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}
