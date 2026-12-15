@@ -326,3 +326,27 @@ test("computeDayDiff is idempotent, handles updates/partial cancels/full cancels
   assert.equal(diff5.cancellations.length, 0);
   assert.equal(diff5.unchanged.length, 3);
 });
+
+test("excludeCourses filters out matching courses case-insensitively", () => {
+  const withLunch = [
+    ...DAY_1_RAW,
+    {
+      teacher_classification: "GV",
+      timetable_period_id: 199,
+      period_index_order: 6,
+      period_name: "Trưa",
+      time_frame: "12:50-13:30",
+      course_name: "Trông trưa-11B2",
+      course_id: 999999,
+      timetable_id: 900999,
+      classroom: "none",
+      teacher: "Staff Member",
+    },
+  ];
+  const blocks = mergeDayPeriods(withLunch, config.mergeRules, config.excludeCourses);
+  assert.equal(blocks.length, 3);
+  assert.equal(
+    blocks.some((b) => b.course_name.toLowerCase().includes("trông trưa")),
+    false
+  );
+});

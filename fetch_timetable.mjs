@@ -312,7 +312,11 @@ async function main() {
         );
       }
       const rawItems = Array.isArray(res.json.data) ? res.json.data : [];
-      const blocks = mergeDayPeriods(rawItems, config.mergeRules);
+      const blocks = mergeDayPeriods(
+        rawItems,
+        config.mergeRules,
+        config.excludeCourses
+      );
       days.push({
         dateISO,
         vinschoolDate,

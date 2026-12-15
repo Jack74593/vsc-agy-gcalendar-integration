@@ -13,6 +13,9 @@
     "morningMaxGapMinutes": 10,
     "afternoonMaxGapMinutes": 30
   },
+  "excludeCourses": [
+    "Trông trưa"
+  ],
   "colors": {
     "cancelled": "8",
     "subjects": {

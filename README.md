@@ -135,6 +135,7 @@ npm run sync
 | `mergeRules.afternoonStartHour` | Hour of day (24h, default `13`) from which afternoon merge rules apply. |
 | `mergeRules.morningMaxGapMinutes` | Maximum break in minutes merged for morning or lunch-boundary periods (default `10`). |
 | `mergeRules.afternoonMaxGapMinutes` | Maximum break in minutes merged when both periods start in the afternoon (default `30`). |
+| `excludeCourses` | Optional list of case-insensitive course-name substrings to skip during sync (e.g., `["Trông trưa"]`). |
 | `colors.cancelled` | Event color ID applied to `[CANCELLED]` classes (default `"8"` Graphite). |
 | `colors.subjects` | Case-insensitive substring map from subject name to Google Calendar event color ID. |
 | `colors.pastelFallbackOrder` | Ordered list of pastel color IDs used deterministically for unmapped subjects. |
